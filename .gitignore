@@ -1,0 +1,19 @@
+# Python バイトコード
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Flask uploads / CSV データ
+uploads/
+data.csv
+
+# Docker / Compose 関連の生成物
+*.log
+*.pid
+docker-compose.override.yml
+*.env
+
+# OS 一般ファイル
+.DS_Store
+Thumbs.db

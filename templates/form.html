@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f7f7f7;
+    }
+
+    .container {
+      max-width: 520px;
+      margin: auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+
+    input[type="text"],
+    textarea,
+    input[type="file"] {
+      width: 100%;
+      margin-top: 6px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+
+    textarea {
+      height: 100px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    button:hover {
+      background-color: #0056c1;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="flex">
+      <h2>依頼箱</h2>
+      <a href="/list" style="
+        display:inline-block;
+        padding:8px 14px;
+        background:#007bff;
+        color:#fff;
+        border-radius:6px;
+        text-decoration:none;
+        margin-bottom:15px;
+      ">依頼一覧</a>
+      </div>
+
+    <form action="/submit" method="post" enctype="multipart/form-data">
+      <label>概要:</label>
+      <input type="text" name="title" maxlength="40" required>
+
+      <label>内容:</label>
+      <textarea name="description" required></textarea>
+
+      <label>経緯・理由:</label>
+      <textarea name="reason"></textarea>
+
+      <label>部署:</label>
+      <input type="text" name="department" required>
+
+      <label>氏名:</label>
+      <input type="text" name="name" required>
+
+      <label>参考画像:</label>
+      <input type="file" name="image" accept="image/*">
+
+      <button type="submit">送信</button>
+    </form>
+  </div>
+</body>
+</html>
